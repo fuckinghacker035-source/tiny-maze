@@ -11,5 +11,3 @@ for _ in[0]*int(L[0]):
   for j in x-1,x+1,x-w,x+w:
    if 0<=j<len(g)and g[j]!='#'and j not in d:d[j]=d[x]+1;q+=j,
  print(d.get(g.index('E'),-1),file=f)
-
-
